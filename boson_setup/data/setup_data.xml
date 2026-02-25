@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Términos de pago por defecto -->
+    <record id="payment_term_immediate" model="account.payment.term">
+        <field name="name">Pago Inmediato</field>
+        <field name="note">Pago al contado</field>
+    </record>
+</odoo>
